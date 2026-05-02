@@ -1,5 +1,5 @@
 # cyber_hunter
-
+<img width="790" height="623" alt="Снимок экрана 2026-05-02 в 14 07 13" src="https://github.com/user-attachments/assets/3698e551-a522-4c2d-a38e-144fc76fce7b" />
 ### Виконано за допомогою Python
 Твій файл `README.md` готовий до використання.
 
